@@ -25,14 +25,14 @@
     "description": "Les exemples de produits sont créés avec un titre et un prix par défaut. Vous pouvez les supprimer à tout moment.",
     "errorCreatingProductsToast": "Une erreur est survenue lors de la création des produits",
     "populateProductsButton": {
-      "one": "Remplir {{count}} produit",
-      "other": "Remplir {{count}} produits",
-      "many": "Remplir {{count}} produits"
+      "one": "Ajouter {{count}} produit",
+      "many": "Ajouter {{count}} produits",
+      "other": "Ajouter {{count}} produits"
     },
     "productsCreatedToast": {
-      "one": "{{count}} produit créé !",
-      "other": "{{count}} produits créés !",
-      "many": "{{count}} produits créés !"
+      "one": "{{count}} produit créé !",
+      "many": "{{count}} produits créés !",
+      "other": "{{count}} produits créés !"
     },
     "title": "Compteur de produits",
     "totalProductsHeading": "TOTAL DES PRODUITS"
